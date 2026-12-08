@@ -8,7 +8,10 @@
 
 
 ## Tabulation
+<img width="1600" height="1380" alt="image" src="https://github.com/user-attachments/assets/d616b5b4-40bc-4abf-bbb5-85e9026e5b32" />
 
 ## attach semilog graph
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/22108d0e-5735-4b07-99ad-4641ec7de4b1" />
 
 ## result
+![Uploading image.png…]()
