@@ -5,9 +5,14 @@
 <img width="661" height="592" alt="image" src="https://github.com/user-attachments/assets/e09e8377-c841-434f-a6e6-27394cb075ce" />
 <img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/6aa8245e-8f1b-44d7-b668-3e4dab05b69a" />
 
 ## tabulation
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/57c7654d-1289-4ec9-b83a-63a8626e4cd7" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/3d4cb710-edb2-4f23-8cb2-e5adda447ec9" />
 
 ## attach graph sheet
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/1a906e85-664e-4676-8980-4768f7d87854" />
 
 ## result
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/0e8c5d26-5f6e-4351-a56a-f12761e6c654" />
