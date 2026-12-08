@@ -6,7 +6,10 @@
 
 
 ## LT spice circuit diagram
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/405a861c-ea2e-42dc-aada-db8ccd25d457" />
 
 ## output graph
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/dd2ee799-80cd-4387-91ca-5f2f451d78eb" />
 
 ## result
+<img width="972" height="1600" alt="image" src="https://github.com/user-attachments/assets/1d3e8472-12a9-456e-aef4-a7eb9d57989a" />
